@@ -1,0 +1,30 @@
+<!-- wp:group {"tagName":"footer","layout":{"inherit":true,"type":"constrained"}} -->
+<footer class="wp-block-group"><!-- wp:group {"style":{"spacing":{"padding":{"top":"80px","bottom":"30px"}}}} -->
+<div class="wp-block-group" style="padding-top:80px;padding-bottom:30px"><!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}},"fontSize":"small"} -->
+<p class="has-text-align-center has-small-font-size">Copyright © 2026 - All Rights Reserved - YK Web Design &amp; Development</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></footer>
+<!-- /wp:group -->
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+
+    const aosElements = document.querySelectorAll('.aos-fade');
+    const hero = document.querySelector('.hero');
+
+    hero.setAttribute('data-aos-offset', '0')
+
+    aosElements.forEach(function(el) {
+        el.setAttribute('data-aos', 'fade-up');
+    })
+    AOS.init({
+        startEvent: 'DOMContentLoaded',
+      duration: 800, 
+      once: true
+    });
+  });
+</script>

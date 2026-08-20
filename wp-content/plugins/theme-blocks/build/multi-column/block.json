@@ -1,0 +1,62 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/multi-column",
+  "version": "0.1.0",
+  "title": "Multi-Column",
+  "category": "design",
+  "icon": "columns",
+  "description": "Multi-column block to display content in multiple columns.",
+  "example": {},
+  "parent": [
+    "core/post-content"
+  ],
+  "keywords": [
+    "newspaper",
+    "columns",
+    "flow",
+    "text"
+  ],
+  "supports": {
+    "html": true,
+    "color": {},
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "textdomain": "multi-column",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "attributes": {
+    "columnCount": {
+      "type": "integer",
+      "default": 4
+    },
+    "columnWidth": {
+      "type": "number",
+      "default": 200
+    },
+    "columnGap": {
+      "type": "integer",
+      "default": 40
+    },
+    "columnRuleStyle": {
+      "type": "string",
+      "default": "solid"
+    },
+    "columnRuleColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "columnRuleWidth": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Ignore the WordPress files
+.htaccess
+index.php
+license.txt
+readme.html
+README.md
+xmlrpc.php
+wp-*.php
+
+#Ignore the WordPress core folders
+wp-admin/
+wp-includes/
+
+# Ignore specific wp-content folders
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade
+wp-content/upgrade-temp-backup
+wp-content/plugins/*
+
+#Unignore specific theme-block plugin folders and files
+!wp-content/plugins/theme-blocks
+
+wp-content/plugins/theme-blocks/*
+!wp-content/plugins/theme-blocks/build/
+!wp-content/plugins/theme-blocks/theme-blocks.php
+
+
+
+

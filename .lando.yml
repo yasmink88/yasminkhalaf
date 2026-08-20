@@ -1,0 +1,5 @@
+name: wordpresschallenge
+recipe: wordpress
+config:
+  webroot: .
+  php: '8.3'

@@ -1,0 +1,90 @@
+/*!************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/carousel/style.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************/
+.carousel {
+  position: relative;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.carousel-track {
+  display: flex;
+  align-items: stretch;
+  transition: transform 0.4s ease-in-out;
+}
+
+.carousel-track > * {
+  flex: 0 0 calc((100% - (var(--items-to-show) - 1) * 24px) / var(--items-to-show));
+  max-width: calc((100% - (var(--items-to-show) - 1) * 24px) / var(--items-to-show));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Navigation Buttons */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(246, 246, 246, 0.1);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+  transition: background 0.2s;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-btn:hover {
+  background: rgba(246, 246, 246, 0.35);
+}
+
+.carousel-btn.prev {
+  left: 0;
+}
+.carousel-btn.prev svg {
+  margin-left: -5px;
+}
+
+.carousel-btn.next {
+  right: 0;
+}
+.carousel-btn.next svg {
+  margin-left: 5px;
+}
+
+/* Indicator Dots */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(217, 217, 217, 0.1);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.dot.active {
+  background: #8960E0;
+  transform: scale(1.2);
+}
+
+/*# sourceMappingURL=style-index.css.map*/
