@@ -152,3 +152,8 @@ Tags: responsive, custom-background, custom-logo, featured-images, theme-options
     }
 
 }
+
+/** Recaptcha */
+.grecaptcha-badge {
+    visibility: hidden;
+}
