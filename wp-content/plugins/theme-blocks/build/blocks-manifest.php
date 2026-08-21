@@ -195,5 +195,37 @@ return array(
 		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css',
 		'render' => 'file:./render.php'
+	),
+	'timeline' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'create-block/timeline',
+		'version' => '0.1.0',
+		'title' => 'Timeline',
+		'category' => 'widgets',
+		'icon' => 'menu',
+		'description' => 'An alternating timeline block with editable titles and subtitles.',
+		'example' => array(
+			
+		),
+		'supports' => array(
+			'html' => false
+		),
+		'attributes' => array(
+			'items' => array(
+				'type' => 'array',
+				'default' => array(
+					array(
+						'subtitle' => 'Company/Date',
+						'title' => 'Job Title'
+					)
+				)
+			)
+		),
+		'textdomain' => 'timeline',
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'viewScript' => 'file:./view.js'
 	)
 );

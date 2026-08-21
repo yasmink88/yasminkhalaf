@@ -1,5 +1,5 @@
 {
-	"$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
 	"version": 3,
 	"settings": {
 		"appearanceTools": true,
@@ -58,55 +58,55 @@
 				{
 					"fontFace": [
 						{
+							"fontDisplay": "swap",
 							"fontFamily": "Sarabun",
 							"fontStyle": "normal",
 							"fontWeight": "300",
-							"fontDisplay": "swap",
 							"src": [
 								"file:./assets/fonts/sarabun/sarabun-300-normal.woff2"
 							]
 						},
 						{
+							"fontDisplay": "swap",
 							"fontFamily": "Sarabun",
 							"fontStyle": "normal",
 							"fontWeight": "700",
-							"fontDisplay": "swap",
 							"src": [
 								"file:./assets/fonts/sarabun/sarabun-700-normal.woff2"
 							]
 						},
 						{
+							"fontDisplay": "swap",
 							"fontFamily": "Sarabun",
 							"fontStyle": "normal",
 							"fontWeight": "500",
-							"fontDisplay": "swap",
 							"src": [
 								"file:./assets/fonts/sarabun/sarabun-500-normal.woff2"
 							]
 						},
 						{
+							"fontDisplay": "swap",
 							"fontFamily": "Sarabun",
 							"fontStyle": "italic",
 							"fontWeight": "300",
-							"fontDisplay": "swap",
 							"src": [
 								"file:./assets/fonts/sarabun/sarabun-300-italic.woff2"
 							]
 						},
 						{
+							"fontDisplay": "swap",
 							"fontFamily": "Sarabun",
 							"fontStyle": "italic",
 							"fontWeight": "700",
-							"fontDisplay": "swap",
 							"src": [
 								"file:./assets/fonts/sarabun/sarabun-700-italic.woff2"
 							]
 						},
 						{
+							"fontDisplay": "swap",
 							"fontFamily": "Sarabun",
 							"fontStyle": "italic",
 							"fontWeight": "500",
-							"fontDisplay": "swap",
 							"src": [
 								"file:./assets/fonts/sarabun/sarabun-500-italic.woff2"
 							]
